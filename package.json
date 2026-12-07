@@ -1,0 +1,13 @@
+{
+  "name": "e-modul-smk",
+  "version": "1.0.0",
+  "description": "Portal e-modul SMK (Nextcloud)",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "dotenv": "^16.4.5"
+  }
+}

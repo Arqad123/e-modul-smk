@@ -1,0 +1,34 @@
+[
+  {
+    "kode": "AIJ",
+    "nama": "Administrasi Infrastruktur Jaringan",
+    "ket": "XI TKJ",
+    "sesi": [
+      "VLAN",
+      "Routing statis",
+      "OSPF",
+      "Praktik"
+    ]
+  },
+  {
+    "kode": "ASJ",
+    "nama": "Administrasi Sistem Jaringan",
+    "ket": "XI TKJ",
+    "sesi": [
+      "DNS",
+      "Web server",
+      "Mail server",
+      "Praktik"
+    ]
+  },
+  {
+    "kode": "TLJ",
+    "nama": "Teknologi Layanan Jaringan",
+    "ket": "XII TKJ",
+    "sesi": [
+      "VoIP",
+      "Streaming",
+      "Praktik"
+    ]
+  }
+]
